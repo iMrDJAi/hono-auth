@@ -1,0 +1,49 @@
+{
+  "name": "hono-auth",
+  "version": "0.1.0",
+  "description": "Authentication middleware for Hono. Inspired by NextAuth.js.",
+  "author": {
+    "name": "${Mr.DJA}"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iMrDJAi/hono-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iMrDJAi/hono-auth/issues"
+  },
+  "homepage": "https://github.com/iMrDJAi/hono-auth#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=18",
+    "bun": ">=1.0.0"
+  },
+  "main": "dist/cjs/hono-auth.js",
+  "module": "dist/esm/hono-auth.js",
+  "types": "dist/types/hono-auth.d.ts",
+  "exports": {
+    "./src/hono-auth.ts": "./src/hono-auth.ts",
+    ".": {
+      "import": "./dist/esm/hono-auth.js",
+      "require": "./dist/cjs/hono-auth.js",
+      "default": "./dist/esm/hono-auth.js"
+    }
+  },
+  "scripts": {
+    "build:esm": "bun build ./src/hono-auth.ts --outdir ./dist/esm --format esm --external '*' --target node --minify",
+    "build:cjs": "bun build ./src/hono-auth.ts  --outdir ./dist/cjs --format cjs --external '*' --target node --minify",
+    "build:types": "bunx tsc -p tsconfig.build.json",
+    "build": "bun run build:types && bun run build:esm && bun run build:cjs"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "hono": ">=4"
+  },
+  "dependencies": {
+    "microcbor": "^1.2.0"
+  }
+}

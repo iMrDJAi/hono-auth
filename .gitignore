@@ -1,0 +1,16 @@
+node_modules
+build
+dist
+*.local
+*.tsbuildinfo
+.eslintcache
+.env*
+
+.vscode
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
