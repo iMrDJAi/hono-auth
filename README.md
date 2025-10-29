@@ -1,5 +1,5 @@
 # hono-auth
-[![npm](https://img.shields.io/npm/v/?color=hono-authred)](https://www.npmjs.com/package/hono-auth)
+[![npm](https://img.shields.io/npm/v/hono-auth)](https://www.npmjs.com/package/hono-auth) [![GitHub Repo stars](https://img.shields.io/github/stars/iMrDJAi/hono-auth?style=social)](https://github.com/iMrDJAi/hono-auth)
 
 
 Authentication middleware for Hono. Inspired by NextAuth.js.
