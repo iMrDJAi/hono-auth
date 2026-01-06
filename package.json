@@ -19,6 +19,7 @@
     "node": ">=18",
     "bun": ">=1.0.0"
   },
+  "files": ["./src", "./dist"],
   "main": "dist/cjs/hono-auth.js",
   "module": "dist/esm/hono-auth.js",
   "types": "dist/types/hono-auth.d.ts",
